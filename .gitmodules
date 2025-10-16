@@ -1,0 +1,6 @@
+[submodule "truckManagementFrontend"]
+	path = truckManagementFrontend
+	url = https://github.com/arpit-gupta17/truckManagementfrn.git
+[submodule "truckManagementBackend"]
+	path = truckManagementBackend
+	url = https://github.com/arpit-gupta17/truckManagementbck.git
